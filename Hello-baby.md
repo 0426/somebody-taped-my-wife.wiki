@@ -1,0 +1,1 @@
+I probably shouldn't be doing all the things around doing but everything is so she grit and imbedded I have to like get accounts I have to put posts I have to go to websites it's really difficult and can a scary at the same time
